@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+streamlit
+requests
+pymupdf
+faiss-cpu
+sentence-transformers
+sqlalchemy
+pandas
+plotly
+python-multipart
+ollama
+numpy
